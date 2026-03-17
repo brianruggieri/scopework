@@ -1,0 +1,5 @@
+.DS_Store
+.claude/settings.local.json
+.claude/IMPLEMENTATION-PLANv2.md
+/tmp/
+*.bak
